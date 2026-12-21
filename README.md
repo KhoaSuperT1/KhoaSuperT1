@@ -191,9 +191,9 @@ current_focus:
 <div align="center">
   <p><i>Each commit is rendered as an isometric 3D block:</i></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-gitblock.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg">
-    <img alt="3D Contribution Blocks" src="./profile-3d-contrib/profile-gitblock.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-night-green.svg">
+    <img alt="3D Contribution Blocks" src="./profile-3d-contrib/profile-night-green.svg" width="100%">
   </picture>
 </div>
 

@@ -25,6 +25,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Remove Language Pie From Night Green SVG
+        run: node scripts/clean-3d-svg.js
+
       - name: Commit and Push changes
         run: |
           git config --local user.name "KhoaSuperT1"
