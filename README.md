@@ -15,7 +15,7 @@
 
 ---
 
-### ☕ Giới thiệu về tôi
+### ☕ About Me
 
 <table border="0" style="border: none;">
   <tr border="0">
@@ -26,7 +26,7 @@
     </td>
     <td width="74%" style="border: none; vertical-align: middle; padding-left: 20px;">
       <p align="left">
-        Chào mừng bạn ghé thăm trang cá nhân GitHub của mình. Mình là một lập trình viên chuyên hướng <b>Backend &amp; AI/ML Engineer</b> với thế mạnh về <b>Java</b>, yêu thích kiến trúc phần mềm sạch, phát triển hệ thống trên nền tảng Minecraft và xây dựng những công cụ mang lại giá trị thực tế.
+        Welcome to my GitHub profile. I am a <b>Backend &amp; AI/ML Engineer</b> specializing in <b>Java</b>, passionate about clean software architecture, Minecraft systems engineering, and building practical tools that solve real problems.
       </p>
       <p align="left" style="color: #fde68a;">
         <i>"Clean architecture, reliable performance, and continuous learning."</i>
@@ -42,11 +42,11 @@ profile:
   motto: "Clean architecture, reliable performance, and continuous learning."
 
 current_focus:
-  - ⚙️ Xây dựng hệ thống backend và plugin Java/Python ổn định, tối ưu hiệu năng
-  - 🧠 Nghiên cứu Autonomous AI Agents và tối ưu hóa quản lý ngữ cảnh, bộ nhớ
-  - ⛏️ Phát triển các hệ thống gameplay và công cụ chuyên sâu cho nền tảng Minecraft
-  - 🛡️ Phát triển các giải pháp bảo mật mạng, giám sát gói tin và chống gian lận
-  - 🤝 Chia sẻ kiến thức, kết nối cộng đồng lập trình và tư duy kỹ thuật
+  - ⚙️ Building reliable, high-performance backend systems and Java/Python plugins
+  - 🧠 Researching Autonomous AI Agents and optimizing context and memory management
+  - ⛏️ Developing advanced gameplay systems and tools for the Minecraft platform
+  - 🛡️ Developing network security, packet monitoring, and anti-cheat solutions
+  - 🤝 Sharing knowledge and connecting with the software engineering community
 ```
 
 ---
@@ -60,21 +60,21 @@ current_focus:
 <br />
 
 <details>
-<summary><b>🛠️ Nhấn để xem công nghệ chi tiết</b></summary>
+<summary><b>🛠️ Click to view full tech stack</b></summary>
 <br />
 
-| Danh Mục | Công Nghệ |
+| Category | Technologies |
 | :--- | :--- |
-| **Lõi Ngôn ngữ** | `Java`, `Python`, `TypeScript`, `Rust`, `C++`, `C#` |
-| **Giao diện & Web** | `React.js`, `JavaScript`, `HTML5 / CSS3`, `Responsive UI Components` |
+| **Core Languages** | `Java`, `Python`, `TypeScript`, `Rust`, `C++`, `C#` |
+| **Frontend & Web** | `React.js`, `JavaScript`, `HTML5 / CSS3`, `Responsive UI Components` |
 | **Minecraft Platform** | `Spigot API`, `PaperMC`, `Bukkit`, `PySpigot Engine`, `SkriptLang`, `Packet Level / NMS` |
-| **Môi trường & Công cụ** | `IntelliJ IDEA`, `VS Code`, `Git`, `Docker`, `Linux`, `Maven`, `Gradle` |
+| **Environment & Tools** | `IntelliJ IDEA`, `VS Code`, `Git`, `Docker`, `Linux`, `Maven`, `Gradle` |
 
 </details>
 
 ---
 
-### 🧰 Dự Án Nổi Bật
+### 🧰 Featured Projects
 
 <div align="center">
   <table border="0" style="border: 2px solid #542918; background-color: #1a1412; border-radius: 10px; width: 100%;">
@@ -84,33 +84,33 @@ current_focus:
         <code>Java | Paper &amp; Folia</code>
         <br /><br />
         <div align="left" style="font-size: 12px; color: #fde68a;">
-          • <b>Chức năng:</b> Cổng không gian 3D xuyên thấu cho Nether và End.<br />
-          • <b>Kỹ thuật:</b> Xử lý hoàn toàn ở tầng gói tin, không cần mod phía client.
+          • <b>Feature:</b> 3D see-through portals for the Nether and End.<br />
+          • <b>Tech:</b> Fully packet-based, no client-side mods required.
         </div>
         <br />
-        <a href="https://github.com/KhoaSuperT1/CookiePortal"><b>👉 Xem mã nguồn</b></a>
+        <a href="https://github.com/KhoaSuperT1/CookiePortal"><b>👉 View source</b></a>
       </td>
       <td width="33%" align="center" style="padding: 12px; border: 1px solid #3d1d11; background-color: #231a16;">
         <b>🎬 CookieCamera</b> <br />
         <code>Java | Paper</code>
         <br /><br />
         <div align="left" style="font-size: 12px; color: #fde68a;">
-          • <b>Chức năng:</b> Hệ thống cắt cảnh điện ảnh trực tiếp trong game.<br />
-          • <b>Kỹ thuật:</b> Hỗ trợ đường dẫn camera spline, trigger và point scripts.
+          • <b>Feature:</b> In-game cinematic cutscene system.<br />
+          • <b>Tech:</b> Supports spline camera paths, triggers, and point scripts.
         </div>
         <br />
-        <a href="https://github.com/KhoaSuperT1/CookieCamera"><b>👉 Xem mã nguồn</b></a>
+        <a href="https://github.com/KhoaSuperT1/CookieCamera"><b>👉 View source</b></a>
       </td>
       <td width="33%" align="center" style="padding: 12px; border: 1px solid #3d1d11; background-color: #231a16;">
         <b>🎯 CookieCSG</b> <br />
         <code>Java | Minecraft FPS</code>
         <br /><br />
         <div align="left" style="font-size: 12px; color: #fde68a;">
-          • <b>Chức năng:</b> Hệ thống vũ khí súng phong cách game bắn súng góc nhìn thứ nhất.<br />
-          • <b>Kỹ thuật:</b> Tích hợp mô hình hoạt ảnh tùy biến mượt mà.
+          • <b>Feature:</b> First-person shooter weapon system.<br />
+          • <b>Tech:</b> Smooth custom animated weapon models.
         </div>
         <br />
-        <a href="https://github.com/KhoaSuperT1/CookieCSG"><b>👉 Xem mã nguồn</b></a>
+        <a href="https://github.com/KhoaSuperT1/CookieCSG"><b>👉 View source</b></a>
       </td>
     </tr>
     <tr>
@@ -119,33 +119,33 @@ current_focus:
         <code>Java | Economy Plugin</code>
         <br /><br />
         <div align="left" style="font-size: 12px; color: #fde68a;">
-          • <b>Chức năng:</b> Cơ chế giữ vật phẩm khi tử vong gắn với kinh tế máy chủ.<br />
-          • <b>Kỹ thuật:</b> Tái thiết kế toàn bộ để đạt hiệu năng xử lý cao.
+          • <b>Feature:</b> Economy-based KeepInventory system on death.<br />
+          • <b>Tech:</b> Completely recoded for high server performance.
         </div>
         <br />
-        <a href="https://github.com/KhoaSuperT1/CookieKeepInv-V2"><b>👉 Xem mã nguồn</b></a>
+        <a href="https://github.com/KhoaSuperT1/CookieKeepInv-V2"><b>👉 View source</b></a>
       </td>
       <td width="33%" align="center" style="padding: 12px; border: 1px solid #3d1d11; background-color: #231a16;">
         <b>🛡️ ArmourStand-Limiter-V2</b> <br />
         <code>Java | TPS Optimization</code>
         <br /><br />
         <div align="left" style="font-size: 12px; color: #fde68a;">
-          • <b>Chức năng:</b> Ngăn chặn máy gây lag từ armor stand và entity dư thừa.<br />
-          • <b>Kỹ thuật:</b> Giám sát và bảo vệ độ ổn định TPS cho máy chủ.
+          • <b>Feature:</b> Prevents armor stand lag machines and excess entities.<br />
+          • <b>Tech:</b> Monitors and protects server TPS stability.
         </div>
         <br />
-        <a href="https://github.com/KhoaSuperT1/ArmourStand-Limiter-V2"><b>👉 Xem mã nguồn</b></a>
+        <a href="https://github.com/KhoaSuperT1/ArmourStand-Limiter-V2"><b>👉 View source</b></a>
       </td>
       <td width="33%" align="center" style="padding: 12px; border: 1px solid #3d1d11; background-color: #231a16;">
         <b>📊 CookieTPS</b> <br />
         <code>Java | Spatial GUI</code>
         <br /><br />
         <div align="left" style="font-size: 12px; color: #fde68a;">
-          • <b>Chức năng:</b> Công cụ trực quan hóa hiệu năng bằng giao diện không gian.<br />
-          • <b>Kỹ thuật:</b> Chuyển đổi từ mod sang plugin tiện dụng cho quản trị viên.
+          • <b>Feature:</b> Performance visualization with a spatial GUI.<br />
+          • <b>Tech:</b> Ported from a mod into a plugin for server admins.
         </div>
         <br />
-        <a href="https://github.com/KhoaSuperT1/CookieTPS"><b>👉 Xem mã nguồn</b></a>
+        <a href="https://github.com/KhoaSuperT1/CookieTPS"><b>👉 View source</b></a>
       </td>
     </tr>
   </table>
@@ -153,7 +153,7 @@ current_focus:
 
 ---
 
-### 📊 Bảng Thống Kê
+### 📊 Statistics
 
 <div align="center">
   <table border="0" style="border: none;">
@@ -186,10 +186,10 @@ current_focus:
 
 ---
 
-### 🧱 Bản Đồ Đóng Góp
+### 🧱 Contribution Graph
 
 <div align="center">
-  <p><i>Mỗi commit tương ứng với một khối lập phương Isometric 3D:</i></p>
+  <p><i>Each commit is rendered as an isometric 3D block:</i></p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-gitblock.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg">
@@ -199,7 +199,7 @@ current_focus:
 
 ---
 
-### 🐍 Rắn Săn Mẩu Bánh Quy
+### 🐍 Contribution Snake
 
 <div align="center">
   <picture>
@@ -221,19 +221,19 @@ current_focus:
 
 ---
 
-### 🍵 Kết Nối & Thưởng Trà Cùng Tôi
+### 🍵 Connect With Me
 
 <div align="center">
   <a href="https://discord.gg/vcfHaTVKmZ" target="_blank">
-    <img src="https://img.shields.io/badge/Discord%20Server-Tham%20gia%20ngay-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Server" />
+    <img src="https://img.shields.io/badge/Discord%20Server-Join%20Now-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Server" />
   </a>
   &nbsp;
   <a href="https://facebook.com" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-Kết%20nối-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
   &nbsp;
   <a href="https://threads.net" target="_blank">
-    <img src="https://img.shields.io/badge/Threads-Theo%20dõi-000000?style=for-the-badge&logo=threads&logoColor=fef3c7" alt="Threads" />
+    <img src="https://img.shields.io/badge/Threads-Follow-000000?style=for-the-badge&logo=threads&logoColor=fef3c7" alt="Threads" />
   </a>
   &nbsp;
   <a href="https://github.com/KhoaSuperT1" target="_blank">
@@ -241,7 +241,7 @@ current_focus:
   </a>
 
   <br /><br />
-  <p><i>Kết nối và trao đổi về Backend, AI Agents, Minecraft Plugin và kỹ thuật phần mềm!</i></p>
+  <p><i>Connect and discuss Backend, AI Agents, Minecraft plugins, and software engineering!</i></p>
 </div>
 
 <br />
