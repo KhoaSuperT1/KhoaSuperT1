@@ -215,7 +215,7 @@ current_focus:
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Martin%20Fowler&quote=Any%20fool%20can%20write%20code%20that%20a%20computer%20can%20understand.%20Good%20programmers%20write%20code%20that%20humans%20can%20understand.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Martin Fowler Quote" />
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Cory%20House&quote=Code%20is%20like%20humor.%20When%20you%20have%20to%20explain%20it%2C%20it%20is%20bad.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Cory House Quote" />
 </p>
 <!--END_SECTION:quote-->
 
