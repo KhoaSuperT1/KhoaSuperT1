@@ -215,7 +215,7 @@ current_focus:
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Cory%20House&quote=Code%20is%20like%20humor.%20When%20you%20have%20to%20explain%20it%2C%20it%20is%20bad.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Cory House Quote" />
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Oscar%20Wilde&quote=Experience%20is%20the%20name%20everyone%20gives%20to%20their%20mistakes.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Oscar Wilde Quote" />
 </p>
 <!--END_SECTION:quote-->
 
