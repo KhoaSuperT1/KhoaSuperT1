@@ -215,7 +215,7 @@ current_focus:
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Oscar%20Wilde&quote=Experience%20is%20the%20name%20everyone%20gives%20to%20their%20mistakes.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Oscar Wilde Quote" />
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Kent%20Beck&quote=Make%20it%20work%2C%20make%20it%20right%2C%20make%20it%20fast.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Kent Beck Quote" />
 </p>
 <!--END_SECTION:quote-->
 
