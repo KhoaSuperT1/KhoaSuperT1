@@ -215,7 +215,7 @@ current_focus:
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Kent%20Beck&quote=Make%20it%20work%2C%20make%20it%20right%2C%20make%20it%20fast.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Kent Beck Quote" />
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Robert%20C.%20Martin&quote=Clean%20code%20always%20looks%20like%20it%20was%20written%20by%20someone%20who%20cares.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Robert C. Martin Quote" />
 </p>
 <!--END_SECTION:quote-->
 
