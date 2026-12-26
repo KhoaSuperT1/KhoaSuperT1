@@ -215,7 +215,7 @@ current_focus:
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Robert%20C.%20Martin&quote=Clean%20code%20always%20looks%20like%20it%20was%20written%20by%20someone%20who%20cares.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Robert C. Martin Quote" />
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Oscar%20Wilde&quote=Experience%20is%20the%20name%20everyone%20gives%20to%20their%20mistakes.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Oscar Wilde Quote" />
 </p>
 <!--END_SECTION:quote-->
 
