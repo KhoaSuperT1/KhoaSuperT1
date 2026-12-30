@@ -215,7 +215,7 @@ current_focus:
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=John%20Johnson&quote=First%2C%20solve%20the%20problem.%20Then%2C%20write%20the%20code.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="John Johnson Quote" />
+  <img src="https://readme-daily-quotes.vercel.app/api?author=W.B.%20Yeats&quote=Education%20is%20not%20the%20filling%20of%20a%20pail%2C%20but%20the%20lighting%20of%20a%20fire.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="W.B. Yeats Quote" />
 </p>
 <!--END_SECTION:quote-->
 
