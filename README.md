@@ -215,7 +215,7 @@ current_focus:
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Harold%20Abelson&quote=Programs%20must%20be%20written%20for%20people%20to%20read%2C%20and%20only%20incidentally%20for%20machines%20to%20execute.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Harold Abelson Quote" />
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Frank%20Smith&quote=One%20language%20sets%20you%20in%20a%20corridor%20for%20life.%20Two%20languages%20open%20every%20door%20along%20the%20way.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Frank Smith Quote" />
 </p>
 <!--END_SECTION:quote-->
 
