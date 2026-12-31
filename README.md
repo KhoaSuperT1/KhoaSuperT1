@@ -215,7 +215,7 @@ current_focus:
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=W.B.%20Yeats&quote=Education%20is%20not%20the%20filling%20of%20a%20pail%2C%20but%20the%20lighting%20of%20a%20fire.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="W.B. Yeats Quote" />
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Harold%20Abelson&quote=Programs%20must%20be%20written%20for%20people%20to%20read%2C%20and%20only%20incidentally%20for%20machines%20to%20execute.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Harold Abelson Quote" />
 </p>
 <!--END_SECTION:quote-->
 
