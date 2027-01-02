@@ -215,7 +215,7 @@ current_focus:
 
 <!--START_SECTION:quote-->
 <p align="center">
-  <img src="https://readme-daily-quotes.vercel.app/api?author=Ralph%20Johnson&quote=Before%20software%20can%20be%20reusable%20it%20first%20has%20to%20be%20usable.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Ralph Johnson Quote" />
+  <img src="https://readme-daily-quotes.vercel.app/api?author=Linus%20Torvalds&quote=Talk%20is%20cheap.%20Show%20me%20the%20code.&theme=dark&bg_color=231d19&author_color=f59e0b&accent_color=d97706" alt="Linus Torvalds Quote" />
 </p>
 <!--END_SECTION:quote-->
 
